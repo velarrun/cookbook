@@ -4,19 +4,19 @@ The official collection of examples and best practices for deploying AI models t
 
 ## Why Velar?
 
-Velar is the infrastructure platform optimized for AI startups seeking performance and predictability:
+Velar is the high-performance infrastructure platform for AI startups:
 
-- **Cheaper than Modal:** **6% less** on A100 ($2.36/hr) and **17% less** on L4 ($0.66/hr).
-- **Persistent Endpoints:** Deploy production APIs with zero latency via fixed monthly subscriptions (e.g., $1,400/mo for a dedicated A100).
-- **Serverless Jobs:** Run scripts and fine-tuning with per-second billing and zero infrastructure overhead.
+- **70% Cheaper than Legacy Cloud:** Massive savings compared to AWS SageMaker, GCP Vertex AI, or Azure ML.
+- **Zero Cold Starts:** Unlike traditional serverless, Velar provides **Persistent Endpoints** with dedicated GPUs. Your model is always hot and ready.
+- **Python-Native:** Go from a local script to a production API in one command. No Docker, no K8s, no YAML.
 
 ## 📁 Examples in this Cookbook
 
-| Example | Category | Recommended GPU |
-|---------|----------|-----------------|
-| [`production-api/`](./production-api) | **Production (Tier 3)** | L4 ($0.66/hr) |
-| [`basic-inference/`](./basic-inference) | Developer (Tier 1) | A100 ($2.36/hr) |
-| [`image-generation/`](./image-generation) | Developer (Tier 1) | A100 ($2.36/hr) |
+| Example | Category | Description |
+|---------|----------|-------------|
+| [`production-api/`](./production-api) | **Production** | Persistent API with FastAPI & Pydantic. |
+| [`basic-inference/`](./basic-inference) | Developer | Llama 3 8B Instruct on A100. |
+| [`image-generation/`](./image-generation) | Developer | Flux.1-dev high-speed generation. |
 
 ---
-Ready to scale? Visit [velar.run](https://velar.run) and turn your notebook into a production API.
+Ready to scale? Visit [velar.run](https://velar.run).
