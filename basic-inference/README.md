@@ -27,7 +27,7 @@ python inference.py
 ## ¿Qué está pasando bajo el capó?
 1. **Velar** detecta tus dependencias (`transformers`, `torch`, `accelerate`).
 2. Crea una imagen optimizada basada en `pytorch/pytorch:2.2.1-cuda12.1`.
-3. Provisiona una **GPU A100 80GB** ($2.09/hr) en segundos.
+3. Provisiona una **GPU A100 80GB** ($2.36/hr) en segundos.
 4. Ejecuta la función `generate()` remotamente y te devuelve el resultado por la terminal.
 
 ---
