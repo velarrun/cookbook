@@ -1,12 +1,12 @@
 # Production API: Dedicated Persistent Endpoints 🚀
 
-Este ejemplo muestra cómo desplegar un **Persistent Endpoint**, optimizado para servicios de IA que requieren alta disponibilidad.
+This example demonstrates how to deploy a **Persistent Endpoint**, optimized for AI services requiring high availability and low latency.
 
-- **Costo Imbatible:** En GPUs L4, Velar es un **17% más barato que Modal** ($0.66/hr).
-- **Infraestructura Dedicada:** Para producción, ofrecemos suscripciones fijas (ej. **$1,400/mes** por una A100 80GB) que eliminan la incertidumbre en tu factura mensual.
-- **Zero Cold Start:** Tu modelo siempre está listo en VRAM para responder en milisegundos.
+- **Unbeatable Cost:** On L4 GPUs, Velar is **17% cheaper than Modal** ($0.66/hr).
+- **Dedicated Infrastructure:** For production, we offer fixed subscriptions (e.g., **$1,400/mo** for a dedicated A100 80GB) to ensure predictable monthly billing.
+- **Zero Cold Start:** Your model is always hot in VRAM, ready to respond in milliseconds.
 
-## Cómo ejecutarlo
+## How to run
 ```bash
 python main.py
 ```

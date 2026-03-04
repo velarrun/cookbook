@@ -1,22 +1,22 @@
 # Velar Cookbook 👨‍🍳🔥
 
-Este repositorio contiene las guías y patrones recomendados para llevar modelos de IA a producción usando **Velar**.
+The official collection of examples and best practices for deploying AI models to production with **Velar**.
 
-## ¿Por qué Velar?
+## Why Velar?
 
-Velar es la plataforma de infraestructura optimizada para startups de IA que buscan rendimiento y previsibilidad:
+Velar is the infrastructure platform optimized for AI startups seeking performance and predictability:
 
-- **Más barato que Modal:** **6% menos** en A100 ($2.36/hr) y **17% menos** en L4 ($0.66/hr).
-- **Persistent Endpoints:** Despliega APIs de producción con latencia cero mediante suscripciones fijas (ej. $1,400/mes por una A100 dedicada).
-- **Serverless Jobs:** Ejecuta scripts y fine-tuning con pago por segundo y cero configuración.
+- **Cheaper than Modal:** **6% less** on A100 ($2.36/hr) and **17% less** on L4 ($0.66/hr).
+- **Persistent Endpoints:** Deploy production APIs with zero latency via fixed monthly subscriptions (e.g., $1,400/mo for a dedicated A100).
+- **Serverless Jobs:** Run scripts and fine-tuning with per-second billing and zero infrastructure overhead.
 
-## 📁 Ejemplos en este Cookbook
+## 📁 Examples in this Cookbook
 
-| Ejemplo | Categoría | GPU Recomendada |
-|---------|-----------|-----------------|
+| Example | Category | Recommended GPU |
+|---------|----------|-----------------|
 | [`production-api/`](./production-api) | **Production (Tier 3)** | L4 ($0.66/hr) |
 | [`basic-inference/`](./basic-inference) | Developer (Tier 1) | A100 ($2.36/hr) |
 | [`image-generation/`](./image-generation) | Developer (Tier 1) | A100 ($2.36/hr) |
 
 ---
-¿Listo para escalar? Visita [velar.run](https://velar.run).
+Ready to scale? Visit [velar.run](https://velar.run) and turn your notebook into a production API.

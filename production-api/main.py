@@ -2,16 +2,16 @@ import velar
 from pydantic import BaseModel
 from typing import List
 
-# 1. Definimos la aplicación
+# 1. Define the application
 app = velar.App("production-api-fastapi")
 
-# 2. Imagen con FastAPI + Uvicorn + Pydantic
+# 2. Define image with FastAPI + Uvicorn + Pydantic
 image = (
     velar.Image.from_registry("python:3.11-slim")
     .pip_install("fastapi", "uvicorn", "pydantic", "torch", "transformers")
 )
 
-# Definimos el esquema de datos (Pydantic es el estándar)
+# Define data schema (Pydantic is the industry standard)
 class QueryRequest(BaseModel):
     prompt: str
     max_tokens: int = 128
@@ -20,36 +20,35 @@ class QueryResponse(BaseModel):
     result: str
     status: str = "success"
 
-# 3. Decoramos la función como un Endpoint Persistente (Always-on)
-# Esto garantiza latencia cero para usuarios de producción.
+# 3. Decorate the function as a Persistent Endpoint (Always-on)
+# This guarantees zero latency for production users.
 @app.endpoint(gpu="L4", image=image)
 def predict(request: dict) -> dict:
-    # Velar pasa el request JSON a la función
-    # Aquí puedes usar la lógica de validación de FastAPI o Pydantic
+    # Velar passes the JSON request to the function
     try:
         data = QueryRequest(**request)
         
-        # Simulación de inferencia
+        # Simulated inference logic
         result = f"Model generated: {data.prompt} with {data.max_tokens} tokens."
         
         return QueryResponse(result=result).model_dump()
     except Exception as e:
         return {"error": str(e), "status": "failed"}
 
-# 4. Despliegue y prueba
+# 4. Deployment and Testing
 @app.local_entrypoint()
 def main():
-    print("🚀 Desplegando API de Producción en Velar...")
+    print("🚀 Deploying Production API on Velar...")
     
-    # Desplegar (crea el Persistent Endpoint)
+    # Deploy (creates the Persistent Endpoint)
     app.deploy()
 
-    # Probar el endpoint remotamente
+    # Test the endpoint remotely
     test_payload = {"prompt": "What is the future of AI?", "max_tokens": 256}
-    print(f"📡 Enviando request: {test_payload}")
+    print(f"📡 Sending request: {test_payload}")
     
     result = predict.remote(test_payload)
-    print(f"✨ Respuesta de la API: {result}")
+    print(f"✨ API Response: {result}")
 
 if __name__ == "__main__":
     main()
