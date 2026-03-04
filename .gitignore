@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+output_*.png
+output_*.jpg
+output_*.jpeg
